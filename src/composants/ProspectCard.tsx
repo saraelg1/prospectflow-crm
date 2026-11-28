@@ -1,5 +1,5 @@
 export default function ProspectCard(){
-    console.log("Restaurant Atlas : New");
+    console.log("Render ProspectCard");
     return(
         <p>Restaurant Atlas : New</p>
 
